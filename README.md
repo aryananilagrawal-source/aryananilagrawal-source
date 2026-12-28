@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- TOP ARCHITECTURAL HERO BANNER -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:0f172a,65:1e3a8a,100:6d28d9&height=230&section=header&text=ARYAN%20AGRAWAL&fontSize=48&fontAlign=50&fontAlignY=34&animation=twinkling&fontColor=f8fafc&desc=%E2%9A%A1%20CSE%20(AI%20%26%20ML)%20%E2%80%A2%20Systems%20Engineering%20%E2%80%A2%20Algorithmic%20Architect%20%E2%9A%A1&descAlign=50&descAlignY=58&descSize=16&stroke=38bdf8&strokeWidth=1" width="100%" alt="Aryan Agrawal Hero Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:0f172a,65:1e3a8a,100:6d28d9&height=230&section=header&text=ARYAN%20AGRAWAL&fontSize=48&fontAlign=50&fontAlignY=34&animation=twinkling&fontColor=f8fafc&desc=%E2%9A%A1%20CSE%20(AI%20%26amp%3B%20ML)%20%E2%80%A2%20Systems%20Engineering%20%E2%80%A2%20Algorithmic%20Architect%20%E2%9A%A1&descAlign=50&descAlignY=58&descSize=16&stroke=38bdf8&strokeWidth=1" width="100%" alt="Aryan Agrawal Hero Banner" />
 
   <!-- ANIMATED TERMINAL TYPING BAR -->
   <a href="https://git.io/typing-svg">
@@ -11,9 +11,6 @@
   <br/><br/>
 
   <!-- PRIMARY CONNECT & TELEMETRY PILLS -->
-  <a href="https://linkedin.com/in/aryan-agrawal">
-    <img src="https://img.shields.io/badge/LINKEDIN-0284C7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
   <a href="mailto:aryananilagrawal@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
